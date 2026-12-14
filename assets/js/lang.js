@@ -30,10 +30,23 @@ const translations = {
 		item8_title: "Ring with square setting",
 		item8_date: "May - June 2026",
 		item8_desc: "A fitting ring with handmade setting for a carré cut stone",
+		item9_title: "Silver necklace with stone",
+		item9_date: "November 2025",
+		item9_desc: "Silver square tube with zirconia.",
+		item10_title: "Ring holder necklace",
+		item10_date: "April 2026",
+		item10_desc: "Silver necklace made of cast silver bar. A ring can be put on the shape without taking the necklace off.",
+		item11_title: "Link necklace",
+		item11_date: "November - December 2026",
+		item11_desc: "Silver necklace, made up of 18 identical links, with a fitting clasp in the same shape.",
+		item12_title: "Rugged ring",
+		item12_date: "November 2026",
+		item12_desc: "Silver ring made of a rolled out cast silver bar, no extra solderings to keep the rugged look, with 22 garnets of different sizes.",
 
 		// Home Page
 		home_heading: "Goldsmithing",
 		home_intro: "Jewellery and product design",
+		home_heading2: "Recent Works",
 
 		//Carosel
 		work_01: "Link bracelet",
@@ -80,10 +93,23 @@ const translations = {
 		item8_title: "Ring met vierkante zetkast",
 		item8_date: "Mei - Juni 2026",
 		item8_desc: "Een passende ring met handgemaakte zetkast voor een carré geslepen steen",
+		item9_title: "Zilvere ketting met steen",
+		item9_date: "November 2025",
+		item9_desc: "Zilveren vierkante buis met zirkonia",
+		item10_title: "Ring houder ketting",
+		item10_date: "April 2026",
+		item10_desc: "Zilveren ketting gemaakt van getrokken gietstaaf. Hier kan een ring aan gehangen worden zonder de ketting af te hoeven doen.",
+		item11_title: "Schakel collier",
+		item11_date: "November - December 2026",
+		item11_desc: "Zilveren collier, bestaande uit 18 identieke schakels met een passende sluiting in dezelfde vorm.",
+		item12_title: "Ruige ring",
+		item12_date: "November 2026",
+		item12_desc: "Zilveren ring gemaakt uit gewalste gietstaaf, zonder extra solderingen om een ruige look te houden, met 22 granaten van diverse maten.",
 
 		// Home Page
 		home_heading: "Goudsmeden",
 		home_intro: "Sieraden en productontwerp",
+		home_heading2:"Recent werk",
 
 		//Carosel
 		work_01: "Schakelarmband",
