@@ -75,9 +75,9 @@ const translations = {
 		item2_title: "Passend vijlen",
 		item2_date: "Oktober 2025",
 		item2_desc: "Een kleine puzzel waarin twee verschillende stukjes metaal door precies te vijlen klemmend in een stuk messing blijven zitten.",
-		item3_title: "Puzzle",
+		item3_title: "Puzzel",
 		item3_date: "November 2025",
-		item3_desc: "Onze eerste eigen design bestaande uit 7 losse elementen. Hierbij heb ik mijzelf uitgedaagd door ook hier de puzzel klemmend te maken.",
+		item3_desc: "Ons eerste eigen design bestaande uit 7 losse elementen. Hierbij heb ik mijzelf uitgedaagd door ook hier de puzzel klemmend te maken.",
 		item4_title: "Klinkring",
 		item4_date: "December 2025",
 		item4_desc: "Een uit alpaca en plexiglas gemaakt design, aan elkaar gemonteerd met klinknagels.",
@@ -109,13 +109,13 @@ const translations = {
 		// Home Page
 		home_heading: "Goudsmeden",
 		home_intro: "Sieraden en productontwerp",
-		home_heading2:"Recent werk",
+		home_heading2:"Recente werken",
 
 		//Carosel
 		work_01: "Schakelarmband",
 		work_02: "Strippenbroche",
 		work_03: "Klinkring",
-		work_04: "Puzzle",
+		work_04: "Puzzel",
 		work_05: "Ring",
 
 		// About Page
